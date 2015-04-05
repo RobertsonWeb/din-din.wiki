@@ -15,9 +15,6 @@ Ativar a virtualenv:
 Instalar:
 ```pip install -r requirements.txt```
 
-Criar as migrações de banco de dados:
-```python manage.py makemigrations```
-
 Aplicar as migrações no banco de dados:
 ```python managet.py migrate```
 
